@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.idea/
+.vscode/
+MNIST_Data/
+save_direct.ckpt
+training_history.json
+prediction_result.png
+.env
+.DS_Store

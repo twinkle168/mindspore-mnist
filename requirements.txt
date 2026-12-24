@@ -1,0 +1,5 @@
+numpy
+matplotlib
+jupyterlab
+# MindSpore 2.4.10 was used in the recorded Ascend/CANN environment.
+# Install the MindSpore build appropriate for your CPU/GPU/Ascend platform.
